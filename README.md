@@ -21,7 +21,3 @@ git clone https://github.com/ComplexRobot/writing-skill ~/.hermes/skills/writing
 ## Use
 
 Start a new session and ask the agent to write something, such as a reply, a commit message or a README. It loads the skill on its own, and it reads the reference file for that kind of text before it writes.
-
-## Contributing
-
-Open an issue when a rule leads the agent to write worse, or when an example reads badly.
