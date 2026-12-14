@@ -8,7 +8,8 @@ Read this before writing or editing a README.
 - Show how to install the project and the smallest way to use it, with the output to expect, or link to the page that does.
 - Keep to what a newcomer needs, and link the full documentation.
 - Say what the project does not do, and its status when it is deprecated, unfinished or in maintenance.
-- Say where to get help and how to contribute.
+- Say where to get help.
+- Add a contributing section only when asked.
 - Leave the licence out of a README when the page that hosts it shows the licence beside it.
 - Change the README together with the code it describes.
 
@@ -105,7 +106,7 @@ For more information about why request is deprecated and possible alternatives r
 [this issue](https://github.com/request/request/issues/3142).
 ````
 
-## Examples: help and contributing
+## Examples: help
 
 ### Where to ask questions and what the issue list is for
 
