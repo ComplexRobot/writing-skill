@@ -1,25 +1,25 @@
 # Pull requests
 
-Read this before writing a pull request's title or description.
+Read this file before writing a pull request's title or description.
 
 ## Rules
 
-- Follow the repository's template and its rules for titles.
+- Follow the project's template and the project's rules for titles.
 - Write the title as what the change does, in the imperative, naming the area.
 - Give the reason in the description: the problem first, then the approach taken.
 - Say how the change was checked, such as tests, numbers before and after, a screenshot or steps to try it.
-- Name the cost, the unfinished part, what is uncertain and the kind of review wanted.
+- Name the cost, the unfinished part, the uncertain part and the kind of review wanted.
 - Put a breaking change first, with the exact replacement for what breaks.
 - In a revert, give the reason for reverting.
-- In a draft, say that it is a draft and which feedback it asks for.
-- Keep one change in one pull request, and tell the reviewer in which order to read a large one.
-- Make the description understandable without its links, and link the issue.
+- In a draft, say that the pull request is a draft and which feedback it asks for.
+- Keep one change in one pull request, and tell the reviewer in which order to read a large pull request.
+- Make the description complete in itself, and link the issue.
 - Leave to the diff what the diff shows.
-- Write the description to the commit message rules when the project turns it into the commit message.
+- Write the description to the rules of `commit-messages.md` when the project turns it into the commit message.
 
 ## Examples: a bug fix
 
-### Bug fix: symptom, the standard that applies, and the fallback
+### A bug fix: the symptom, the standard that applies and the fallback
 
 https://github.com/home-assistant/core/pull/170468
 
@@ -39,7 +39,7 @@ This PR implements the same fallback logic recently merged into the upstream `ca
 
 ## Examples: a performance change with numbers
 
-### Regression fix with the cause and the measured gain
+### A regression fix with its cause and the measured gain
 
 https://github.com/llvm/llvm-project/pull/194668
 
@@ -54,7 +54,7 @@ This fix restores the "early out" condition and shows an ~14% improvement for th
 
 ## Examples: a dependency update
 
-### Dependency bump that replaces a stuck bot pull request
+### A dependency update that replaces a stuck bot pull request
 
 https://github.com/bevyengine/bevy/pull/24504
 
@@ -80,7 +80,7 @@ Ran the tool before and after and it looked the same.
 
 ## Examples: a revert
 
-### Revert because behaviour differs across platforms; asks for discussion
+### A revert because behaviour differs across platforms, with a request for discussion
 
 https://github.com/rust-lang/rust/pull/130846
 
@@ -98,7 +98,7 @@ At the very least I think it could use some more discussion before being instant
 
 ## Examples: a draft that asks for feedback
 
-### Draft that says it is a draft and what feedback it wants
+### A draft that says it is a draft and that the author wants feedback
 
 https://github.com/rust-lang/rust/pull/70740
 
@@ -116,7 +116,7 @@ Opening it as a draft PR to gather some feedback, before I put more work in it.
 
 ## Examples: a documentation change
 
-### Docs rework with the reason and what moved
+### A documentation change with its reason and the content it moves
 
 https://github.com/python/cpython/pull/123544
 

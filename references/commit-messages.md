@@ -1,18 +1,18 @@
 # Commit messages
 
-Read this before writing a commit message.
+Read this file before writing a commit message.
 
 ## Rules
 
-- Copy the repository's own conventions for the subject's form, its trailers and its issue references.
-- Write the subject as a short imperative summary of what the change does, with no full stop.
+- Copy the project's form for the subject, for trailers and for issue references.
+- Write the subject as an imperative summary of what the change does, with no full stop.
 - Keep the subject within 72 characters.
 - Leave the body out when the subject says everything.
-- Open the body with the problem as it is now, in the present tense. Give the fix after it, in the imperative.
+- Open the body with the problem as it is now, in the present tense. Give the fix after the problem, in the imperative.
 - Give the reason as the mechanism, the exact condition and the effect, and name the functions, fields and flags involved.
 - Leave to the diff what the diff shows.
 - Say what the change costs, leaves out or still gets wrong.
-- Back a claim of speed or size with a number measured before and after.
+- Back a claim of speed or size with numbers measured before and after the change.
 - In a refactor, say that behaviour does not change.
 - In a revert, give the reason for reverting.
 - In a security fix, name the harm an attacker could do.
@@ -24,7 +24,7 @@ Read this before writing a commit message.
 
 ## Examples: one line with no body
 
-### One-line message with no body, naming the bug and the method
+### A one-line message that names the bug and the method
 
 https://github.com/django/django/commit/ca5746b8680a5e7e14014d365c0610f825df1dae
 
@@ -36,7 +36,7 @@ Fixed #37143 -- Added missing chunk_size=None check to QuerySet.aiterator().
 
 ## Examples: a bug fix with its cause
 
-### Parsing bug shown with concrete inputs, then the new rule
+### A parsing bug shown with concrete inputs, then the new rule
 
 https://github.com/llvm/llvm-project/commit/71c6d97a1150533f968b474a2386336b9194ae11
 
@@ -57,7 +57,7 @@ implicit top-level module.
 
 ## Examples: a new feature
 
-### New encoding variant explained by its one difference from the old one
+### A new encoding variant explained by its one difference from the old one
 
 https://github.com/postgres/postgres/commit/e1d917182c1953b16b32a39ed2fe38e3d0823047
 
@@ -74,7 +74,7 @@ thus making it safe for URL addresses and file systems.
 
 ## Examples: a refactor with no change in behaviour
 
-### Field becomes a method; says no behaviour change
+### A field becomes a method, and the message says that behaviour does not change
 
 https://github.com/golang/go/commit/94819a5099134862869593c0ad31547d9ecf8a59
 
@@ -94,7 +94,7 @@ No behavior change.
 
 ## Examples: a performance change with numbers
 
-### Quadratic cost named, the fix, and a before and after time
+### The quadratic cost named, then the fix and the time before and after
 
 https://github.com/llvm/llvm-project/commit/d5a22c0d1c26b45c725a101ced5bb8a6d8271421
 
@@ -121,7 +121,7 @@ Tested with ninja -C build check-lld-coff: 559 passed, 6 unsupported.
 
 ## Examples: a revert
 
-### Short revert naming the regression it fixes
+### A short revert that names the regression it fixes
 
 https://github.com/python/cpython/commit/35a000974a97248ffe4137ac01373f391cfc3728
 
@@ -137,7 +137,7 @@ https://github.com/python/cpython/pull/158608#issuecomment-6027641907
 
 ## Examples: a dependency or build change
 
-### Dependency refresh with the reason and the command run
+### A dependency update with its reason and the commands that were run
 
 https://github.com/golang/go/commit/dc913c316a00d7233e14c80fc4d829a79f5c97b6
 
@@ -160,7 +160,7 @@ updatestd -goroot=$(pwd) -branch=master
 
 ## Examples: a change that leaves something unfixed, or follows a discussion
 
-### Assertion removed after a discussion; the failing case named
+### An assertion removed after a discussion, with the failing case named
 
 https://github.com/postgres/postgres/commit/b8926a5b4bb82e3c56855185da4106d24d26154c
 
@@ -177,7 +177,7 @@ contort things to get a tag assigned, just remove the assertion.
 
 ## Examples: a security fix
 
-### Double free on an error path, step by step
+### A double free on an error path, told step by step
 
 https://github.com/python/cpython/commit/4ecf6ca1b3d1eb8bb9afd0c0b9dfdbebdc9e05fc
 

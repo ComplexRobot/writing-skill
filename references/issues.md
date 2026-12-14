@@ -1,22 +1,22 @@
 # Issues
 
-Read this before writing or rewriting an issue.
+Read this file before writing or rewriting an issue.
 
 ## Rules for every issue
 
-- Follow the form of the project's existing issues and its template: their sections, their length and the shape of a checklist line.
-- Write the title as the symptom or the deliverable, in specific words someone would search for.
+- Follow the form of the project's existing issues and its template: their sections, their length and the form of a checklist line.
+- Write the title as the symptom or the outcome wanted, in specific words someone would search for.
 - State the point within the first 20 words.
-- Put one problem or one deliverable in one issue.
-- State each requirement in the issue's own voice, without quoting the conversation it came from.
+- Put one problem or one outcome in one issue.
+- State each requirement in the issue's own voice, without quoting the conversation the requirement came from.
 
-## A fault report
+## A bug report
 
-- Give the steps to reproduce first, then what happened and what was expected, then the version and system copied as text from the tool.
-- Give the smallest input that reproduces the fault.
+- Give the steps to reproduce first, then the actual and the expected result, then the version and the system as text copied from the tool.
+- Give the smallest input that reproduces the bug.
 - In a regression, name the version that worked and the version that broke.
 - Give numbers in a performance report, and the advisory or the harm in a security report.
-- Mark an interpretation as an interpretation, and say when the fault does not happen every time.
+- Mark an interpretation as an interpretation, and say so when the bug does not happen every time.
 
 ## A task or a feature request
 
@@ -27,14 +27,18 @@ Read this before writing or rewriting an issue.
 ## A tracking issue
 
 - Open with one sentence of scope.
-- Write each checklist line as one step in about six words, with its link.
+- Write each checklist line as one step, with its link.
 - List only the open questions that nobody would otherwise think to ask.
-- Leave out a section for what happens anyway in the normal course of the work.
+- Leave out a section for what happens anyway during the work.
 - Leave out an opening clause that restates what a linked issue or a label already shows.
 
-## Examples: a fault report
+## Principles
 
-### Data loss from a child process, with expected and actual counts
+- Keep a checklist line to about six words.
+
+## Examples: a bug report
+
+### A bug report on data loss from a child process, with the expected and actual counts
 
 https://github.com/nodejs/node/issues/7184
 
@@ -71,7 +75,7 @@ p.stdout.pipe(through);
 
 ## Examples: a feature request that states the problem first
 
-### A feature request: the surprise, a code workaround, then the ask
+### A feature request: the surprise, a code workaround, then the request
 
 https://github.com/rust-lang/rust/issues/23818
 
@@ -115,7 +119,7 @@ See the top post of [this discussion](https://github.com/golang/go/discussions/6
 
 ## Examples: a tracking issue
 
-### A tracking issue for documentation work, grouped by finished area
+### A tracking issue for documentation work, grouped by area, with the finished steps ticked
 
 https://github.com/python/cpython/issues/145912
 
@@ -139,7 +143,7 @@ This is a tracking issue for the ongoing effort to improve thread safety documen
 
 ## Examples: a task that sets work for someone
 
-### A task: problem, fix, a count, an example, work split by directory
+### A task: the problem, the fix, a count, an example and the work split by directory
 
 https://github.com/kubernetes/kubernetes/issues/105678
 
@@ -173,7 +177,7 @@ It makes sense to split this work into individual PRs, one per OWNERS file under
 
 ## Examples: a documentation issue
 
-### A documentation issue: what the docs lack, why it hurts, the wish
+### A documentation issue: the gap in the documentation, the harm and the request
 
 https://github.com/nodejs/node/issues/6578
 
@@ -189,7 +193,7 @@ I regularly find developers attempting to use features that only exist on the mo
 It would be quite helpful if the API docs were annotated with the version in which an API was introduced.
 ````
 
-### A documentation issue that names the missing detail and where it bites
+### A documentation issue that names the gap and the harm the gap causes
 
 https://github.com/rust-lang/rust/issues/51430
 

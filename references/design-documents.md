@@ -1,29 +1,33 @@
 # Technical design documents
 
-Read this before writing a technical design document, the document that proposes one change for approval before it is planned and built.
+Read this file before writing a technical design document, the document that proposes one change for approval before the change is planned and built.
 
 ## Rules
 
 - Follow the project's template where it has one.
-- Open with one short paragraph that says what is proposed.
+- Open with one paragraph that says what is proposed.
 - Give the problem, with a concrete case, a number or a snippet, before the design.
-- State each behaviour so that a reviewer can tell whether it is met: one meaning, exact quantities, no escape clause, and a worked input with its result for each case.
-- Give the reason for each choice, in full sentences.
+- State each behaviour so that a reviewer can tell whether it is met: one meaning, exact quantities, no optional wording such as "where possible", and a worked example with its result for each case.
+- Give the reason for each decision, in complete sentences.
 - List the alternatives rejected. Say what is good about each and what it would cost.
-- State the effect on what already exists, and the costs, as plainly as the benefits.
+- State the effect on what already exists, and state the costs beside the benefits.
 - Name each departure from a written rule of the project.
 - Say what the document leaves out, each item with its reason.
-- Mark what is undecided, and say where it gets decided.
-- Fix the behaviour and leave the method to the builder.
+- Mark each undecided point, and say where the point gets decided.
+- Settle the behaviour, and leave the method to the builder.
 - Sketch an interface, a data format or a worked example of behaviour where words alone leave a case open. Keep implementation code out.
 - Leave out what a later document of the same process holds, such as the order of work and the tests.
 - Write "must", "should" and "may" in lower case, with their plain meaning.
-- Keep to one subject and the shortest length the decision needs.
+- Keep to one topic.
 - Change the document and its date when a decision changes.
+
+## Principles
+
+- Keep the document to the shortest length the decision needs.
 
 ## Examples: a summary
 
-### A one-sentence goal, then why it is consistent with sibling features
+### A goal in one sentence, then the reason it is consistent with sibling features
 
 https://github.com/kubernetes/enhancements/blob/master/keps/sig-apps/2599-minreadyseconds-for-statefulsets/README.md
 
@@ -60,7 +64,7 @@ extension Sequence where Element == Int {
 The implementation is extremely brief, weighing in at 19 characters.  Of those 19, however, 7 are consumed by the `return` keyword.
 ````
 
-## Examples: goals and what is left out
+## Examples: the goals and the things left out
 
 ### A decision that names the target set and the part built first
 
@@ -124,9 +128,9 @@ Map.groupBy(array, (num, index) => {
 ```
 ````
 
-## Examples: the reason for a choice
+## Examples: the reason for a decision
 
-### A chosen option with its one-sentence reason
+### A decision with its one-sentence reason
 
 https://github.com/mozilla/application-services/blob/main/docs/adr/0001-update-logins-api.md
 
@@ -136,7 +140,7 @@ Chosen Option: "Reduce the API functions that require the encryption key and pas
 
 ## Examples: a rejected alternative
 
-### Two other strategies, each with its gain and its cost
+### A rejected alternative with its benefit
 
 https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/docs/contribute/governance/rfcs/0002_platform_versioning.md
 
@@ -149,9 +153,9 @@ In some ways, that approach is simpler because the system would not need a
 mechanism to deprecate functionality.
 ````
 
-## Examples: a cost or a drawback
+## Examples: a cost
 
-### A drawbacks section: a cost, a risk, and a precedent
+### A "Drawbacks" section: a cost, a risk, and a precedent
 
 https://github.com/kubernetes/enhancements/blob/master/keps/sig-apps/2599-minreadyseconds-for-statefulsets/README.md
 
@@ -176,7 +180,7 @@ This change is purely additive and does not break source compatibility of any va
 
 ## Examples: an open question
 
-### An open issue naming what must change and who must change it
+### An open question that names the tool that must change and the change it needs
 
 https://github.com/golang/proposal/blob/master/design/60078-loopvar.md
 
@@ -193,7 +197,7 @@ files (derived from the `go.mod` files).
 
 ## Examples: rolling out
 
-### Why a proposal gives no release date, and the placeholder it uses
+### The reason a proposal gives no release date, and the placeholder it uses
 
 https://github.com/golang/proposal/blob/master/design/60078-loopvar.md
 
@@ -211,7 +215,7 @@ loop semantics.
 
 ## Examples: a short decision record
 
-### A decision in two sentences with its one exception, and the follow-up
+### A decision with its one exception, then the follow-up, in two sentences
 
 https://github.com/backstage/backstage/blob/master/docs/architecture-decisions/adr003-avoid-default-exports.md
 

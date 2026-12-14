@@ -1,21 +1,26 @@
 # READMEs
 
-Read this before writing or editing a README.
+Read this file before writing or editing a README.
 
 ## Rules
 
 - Open with what the project is and does, in one or two plain sentences, before badges, images or history.
-- Show how to install the project and the smallest way to use it, with the output to expect, or link to the page that does.
-- Keep to what a newcomer needs, and link the full documentation.
-- Say what the project does not do, and its status when it is deprecated, unfinished or in maintenance.
-- Say where to get help.
+- Show the way to install the project and the smallest way to use it, with the output to expect, or link to the page that does.
+- Link the full documentation.
+- State the status of a project that is deprecated, unfinished or limited to maintenance.
+- Only when asked, say what the project does not do.
+- Add a help section only when asked.
 - Add a contributing section only when asked.
-- Leave the licence out of a README when the page that hosts it shows the licence beside it.
-- Change the README together with the code it describes.
+- Leave the licence out of a README when the hosting page shows the licence beside the README.
+- Change the README when the code it describes changes.
+
+## Principles
+
+- Keep to what a newcomer needs.
 
 ## Examples: an opening
 
-### A two-sentence opening that says what it is and where it sits
+### A two-sentence opening that says what the project is and does
 
 https://github.com/cli/cli/blob/HEAD/README.md
 
@@ -23,9 +28,9 @@ https://github.com/cli/cli/blob/HEAD/README.md
 GitHub CLI, or the gh CLI, is GitHub on the command line. It brings pull requests, issues, and other GitHub concepts to the terminal next to where you are already working with `git` and your code.
 ````
 
-## Examples: install
+## Examples: installation
 
-### An install section of two commands, each with a naming line
+### An installation section of two commands, each with a naming line
 
 https://github.com/microsoft/TypeScript/blob/HEAD/README.md
 
@@ -47,7 +52,7 @@ npm install -D typescript@next
 
 ## Examples: the smallest use
 
-### A one-line description, then install and usage in three short parts
+### A one-line description, then installation and use, each in a short section
 
 https://github.com/jonschlinkert/is-odd/blob/HEAD/README.md
 
@@ -79,9 +84,9 @@ console.log(isOdd(2)); //=> false
 ```
 ````
 
-## Examples: what the project is not, and its limits
+## Examples: what the project does not do
 
-### A limit on one platform, with the error text the user sees
+### A limit on one platform, with the error message the user sees
 
 https://github.com/sharkdp/bat/blob/HEAD/README.md
 
@@ -93,7 +98,7 @@ https://github.com/sharkdp/bat/blob/HEAD/README.md
 
 ## Examples: a status or deprecation notice
 
-### A README that opens on its own deprecation and links the reasons
+### A README that opens on the project's deprecation and links the reasons
 
 https://github.com/request/request/blob/HEAD/README.md
 

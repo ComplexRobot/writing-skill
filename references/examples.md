@@ -1,6 +1,6 @@
 # Examples of good sentences
 
-Read this when a sentence resists revision, and before writing a text of several paragraphs. Follow the address above a passage to read the whole page.
+Read this file when a sentence resists revision and when a text will hold several paragraphs. Follow the link above a passage to read the whole page.
 
 ## Before and after: the doer as subject, the action as verb
 
@@ -15,7 +15,7 @@ https://studentebookhub.com/wp-content/uploads/2024/preview/9780134080413.pdf
 
 ## Before and after: a noun turned back into its verb
 
-### The function of this department is the collection of accounts
+### "The function of this department is the collection" becomes "This department collects"
 
 https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/avoid_common_pitfalls.html
 
@@ -28,9 +28,9 @@ This department collects accounts.
 (4 words)
 ````
 
-## Before and after: subject and verb together
+## Before and after: the subject and the verb together
 
-### A long phrase between subject and verb moves to the front
+### A long phrase between the subject and the verb moves to the front
 
 https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html
 
@@ -41,9 +41,9 @@ Clear (adverbial phrase at the beginning):
 Because of the growing use of computers to store and process corporate information, industrial spying is increasing rapidly.
 ````
 
-## Before and after: empty openers and talk about the text
+## Before and after: empty phrases and talk about the text
 
-### It is the governor who becomes The governor
+### "It is the governor who" becomes "The governor"
 
 https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/avoid_common_pitfalls.html
 
@@ -56,7 +56,7 @@ The governor signs or vetoes bills.
 (6 words)
 ````
 
-### The point I wish to make is that fish sleep
+### "The point I wish to make is that" cut from the front
 
 https://mtsac.edu/writingcenter/handouts/paramedic_method_handout.pdf
 
@@ -67,7 +67,7 @@ Revised: Fish sleep with their eyes open.
 
 ## Before and after: needless words
 
-### It is possible that becomes may
+### "It is possible that" becomes "may"
 
 https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/avoid_common_pitfalls.html
 
@@ -80,7 +80,7 @@ Nothing may come of these preparations.
 (6 words)
 ````
 
-### Each and every book loses one word
+### "Each and every book" loses one word
 
 https://writingcenter.unc.edu/tips-and-tools/conciseness-handout
 
@@ -89,9 +89,9 @@ Example: For each and every book you purchase, you will receive a free bookmark.
 Revision: For every book you purchase, you will receive a free bookmark.
 ````
 
-## Before and after: active and passive
+## Before and after: the active voice and the passive
 
-### A decision was reached becomes The committee decided
+### "A decision was reached" becomes "The committee decided"
 
 https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html
 
@@ -102,7 +102,7 @@ Clear (active):
 The committee decided to postpone the vote.
 ````
 
-## Before and after: positive statement
+## Before and after: a positive statement
 
 ### Stacked negatives turned into a positive statement
 
@@ -117,7 +117,7 @@ People pay more attention to commercials with human interest stories than to oth
 
 ## Before and after: modifiers and pronouns in their place
 
-### Opening participle names the wrong doer
+### An opening phrase whose doer becomes the subject
 
 https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html
 
@@ -137,9 +137,9 @@ Clearer:
 Larissa worked in a national forest last summer; forest management may be her career choice.
 ````
 
-## Before and after: parallel form
+## Before and after: the same grammatical form
 
-### Hiking, swimming, and to ride made parallel
+### "Hiking, swimming, and to ride" given the same form
 
 https://owl.purdue.edu/owl/general_writing/mechanics/parallel_structure.html
 
@@ -152,7 +152,7 @@ Mary likes hiking, swimming, and riding a bicycle.
 
 ## Before and after: the end of the sentence
 
-### Fortitude moved to the end of the sentence
+### "Fortitude" moved to the end of the sentence
 
 https://www.gutenberg.org/cache/epub/37134/pg37134.txt
 
@@ -161,9 +161,9 @@ Humanity has hardly advanced in fortitude since that time, though it has advance
 Humanity, since that time, has advanced in many other ways, but it has hardly advanced in fortitude.
 ````
 
-## From magazines and blogs: an opening sentence
+## From magazines and blogs: a first sentence
 
-### Opening sentence promises magic, the next names where
+### The first sentence promises magic, and the next names the place
 
 https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/
 
@@ -171,7 +171,7 @@ https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/
 There’s a key piece of magic in the engineering of the Internet which you rely on every single day. It happens in the TCP protocol, one of the fundamental building blocks of the Internet.
 ````
 
-### Long first sentence in two parallel halves, then the open question
+### A long first sentence in two parallel halves, then the open question
 
 https://www.wired.com/story/no-one-is-quite-sure-why-ice-is-slippery/
 
@@ -179,7 +179,7 @@ https://www.wired.com/story/no-one-is-quite-sure-why-ice-is-slippery/
 The reason we can gracefully glide on an ice-skating rink or clumsily slip on an icy sidewalk is that the surface of ice is coated by a thin watery layer. Scientists generally agree that this lubricating, liquidlike layer is what makes ice slippery. They disagree, though, about why the layer forms.
 ````
 
-### Time opener, a name and a role, a colon, two choices
+### An opening phrase of time, a name and a role, a colon and two choices
 
 https://www.quantamagazine.org/how-lossless-data-compression-works-20230531/
 
@@ -197,7 +197,7 @@ https://www.quantamagazine.org/how-public-key-cryptography-really-works-20241115
 For thousands of years, if you wanted to send a secret message, there was basically one way to do it. You’d scramble the message using a special rule, known only to you and your intended audience. This rule acted like the key to a lock. If you had the key, you could unscramble the message; otherwise, you’d need to pick the lock.
 ````
 
-### A limit stated with one picture: the upside-down cat
+### A limit stated with one image: the upside-down cat
 
 https://www.quantamagazine.org/what-is-machine-learning-20240708/
 
@@ -205,7 +205,7 @@ https://www.quantamagazine.org/what-is-machine-learning-20240708/
 An “overfitted” model fits its training examples so snugly that it can’t reliably generalize, like a cat-recognizing system that fails when a photo is turned upside-down.
 ````
 
-### One actor and one verb per sentence: a handshake
+### One doer and one verb per clause: a handshake
 
 https://www.quantamagazine.org/what-is-distributed-computing-20241125/
 
@@ -215,7 +215,7 @@ To this day, all internet data transfers begin with TCP’s three-way handshake.
 
 ## From magazines and blogs: a number with its context
 
-### Time openers carry the numbers, the sentences stay flat
+### Opening phrases of time carry the numbers, and the sentences stay plain
 
 https://discord.com/blog/how-discord-stores-trillions-of-messages
 
@@ -241,9 +241,9 @@ https://www.wired.com/story/no-one-is-quite-sure-why-ice-is-slippery/
 In the mid-1800s, an English engineer named James Thomson suggested that when we step on ice, the pressure we exert melts its surface, making it slippery. Under normal conditions, ice melts when the temperature rises to 0 degrees Celsius (32 degrees Fahrenheit). But pressure lowers its melting point, so that even at lower temperatures, a layer of water might form on the surface.
 ````
 
-## From magazines and blogs: an analogy
+## From magazines and blogs: an image
 
-### An analogy built in three sentences, each adding one step
+### An image built in three sentences, each adding one step
 
 https://www.newscientist.com/article/2327125-what-does-it-mean-when-we-say-that-space-time-is-expanding/
 
@@ -261,7 +261,7 @@ https://www.technologyreview.com/2019/01/29/66141/what-is-quantum-computing/amp
 Researchers can generate pairs of qubits that are “entangled,” which means the two members of a pair exist in a single quantum state. Changing the state of one of the qubits will instantaneously change the state of the other one in a predictable way. This happens even if they are separated by very long distances. [...] Nobody really knows quite how or why entanglement works. It even baffled Einstein, who famously described it as “spooky action at a distance.”
 ````
 
-### One sentence admitting the team neither agrees nor understands
+### One sentence that admits the team neither agrees nor understands
 
 https://go.dev/blog/error-syntax
 
@@ -269,9 +269,9 @@ https://go.dev/blog/error-syntax
 If we are honestly taking stock of where we are, we can only admit that we neither have a shared understanding of the problem, nor do we all agree that there is a problem in the first place.
 ````
 
-## From magazines and blogs: a turn
+## From magazines and blogs: a change of direction
 
-### A claim that sounds wrong, then 'But' and the reason
+### A claim that sounds wrong, then "But" and the point
 
 https://www.quantamagazine.org/what-is-machine-learning-20240708/
 
@@ -279,7 +279,7 @@ https://www.quantamagazine.org/what-is-machine-learning-20240708/
 Using one function to repeatedly nudge another function may sound more like busywork than “machine learning.” But that’s the whole point.
 ````
 
-## From magazines and blogs: bad news and a mistake owned
+## From magazines and blogs: bad news and a mistake admitted
 
 ### A team names its own mistake in one sentence
 
