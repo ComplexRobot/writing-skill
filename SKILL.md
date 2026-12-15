@@ -155,6 +155,7 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 
 - Choose each mark for what it does to the reader's pace and to the grouping of the words.
 - Put a comma where a reader would pause.
+- Between two complete clauses, use a period unless the clauses need the closer link of a semicolon.
 
 ### Rules
 
