@@ -7,7 +7,7 @@ description: "Use when writing for a person. Build clear sentences."
 
 Follow this skill for every text a person reads, such as a reply, a question, a report, a document, an issue or a commit message.
 
-Follow the rules and the principles alike. A rule has a test that a text passes or fails. A principle takes judgement to apply.
+Follow the rules and the principles alike. A rule has a test that a text passes or fails. A principle takes judgment to apply.
 
 ## Before the first sentence
 
@@ -20,7 +20,7 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 
 ### Rules
 
-- Open the text with the answer, the result, the decision or the request, and give the support afterwards.
+- Open the text with the answer, the result, the decision or the request, and give the support afterward.
 
 ## Build the sentence
 
@@ -101,6 +101,7 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 - Describe what software does, not what it wants or feels.
 - Leave out superlatives, guarantees and praise of the work.
 - Leave a commonly known abbreviation, such as UTC, AM, MIT or PR, as it is, and spell out any other where it first appears. An abbreviation is commonly known when readers see it more often than the words it abbreviates. In one text, use at most three abbreviations that need spelling out.
+- Use the spellings of one variety of English, such as American English or British English, throughout a text. Take the variety from the existing texts of the project that the text belongs to. When the project has no such texts, infer the variety from a setting of the requester's system, such as the locale or the time zone. When neither the project nor that system shows the variety, ask the requester which variety to use.
 
 ## Names, numbers and examples
 
@@ -137,9 +138,9 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 ### Principles
 
 - Write as a knowledgeable colleague speaking to one reader.
-- Give a judgement in half a sentence, and move on.
+- Give a judgment in half a sentence, and move on.
 - Use one small, specific image in place of a stale phrase.
-- Keep humour rare and dry, and keep information out of it.
+- Keep humor rare and dry, and keep information out of it.
 - Fit the voice to the kind of text.
 
 ### Rules

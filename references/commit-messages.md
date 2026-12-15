@@ -5,7 +5,7 @@ Read this file before writing a commit message.
 ## Rules
 
 - Copy the project's form for the subject, for trailers and for issue references.
-- Write the subject as an imperative summary of what the change does, with no full stop.
+- Write the subject as an imperative summary of what the change does, with no period at the end.
 - Keep the subject within 72 characters.
 - Leave the body out when the subject says everything.
 - Open the body with the problem as it is now, in the present tense. Give the fix after the problem, in the imperative.
@@ -13,7 +13,7 @@ Read this file before writing a commit message.
 - Leave to the diff what the diff shows.
 - Say what the change costs, leaves out or still gets wrong.
 - Back a claim of speed or size with numbers measured before and after the change.
-- In a refactor, say that behaviour does not change.
+- In a refactor, say that behavior does not change.
 - In a revert, give the reason for reverting.
 - In a security fix, name the harm an attacker could do.
 - Name an earlier commit by its short hash and subject, and an issue in the project's form.
@@ -72,9 +72,9 @@ thus making it safe for URL addresses and file systems.
 [...]
 ````
 
-## Examples: a refactor with no change in behaviour
+## Examples: a refactor with no change in behavior
 
-### A field becomes a method, and the message says that behaviour does not change
+### A field becomes a method, and the message says that behavior does not change
 
 https://github.com/golang/go/commit/94819a5099134862869593c0ad31547d9ecf8a59
 

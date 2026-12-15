@@ -7,15 +7,15 @@ Read this file before writing a technical design document, the document that pro
 - Follow the project's template where it has one.
 - Open with one paragraph that says what is proposed.
 - Give the problem, with a concrete case, a number or a snippet, before the design.
-- State each behaviour so that a reviewer can tell whether it is met: one meaning, exact quantities, no optional wording such as "where possible", and a worked example with its result for each case.
+- State each behavior so that a reviewer can tell whether it is met: one meaning, exact quantities, no optional wording such as "where possible", and a worked example with its result for each case.
 - Give the reason for each decision, in complete sentences.
 - List the alternatives rejected. Say what is good about each and what it would cost.
 - State the effect on what already exists, and state the costs beside the benefits.
 - Name each departure from a written rule of the project.
 - Say what the document leaves out, each item with its reason.
 - Mark each undecided point, and say where the point gets decided.
-- Settle the behaviour, and leave the method to the builder.
-- Sketch an interface, a data format or a worked example of behaviour where words alone leave a case open. Keep implementation code out.
+- Settle the behavior, and leave the method to the builder.
+- Sketch an interface, a data format or a worked example of behavior where words alone leave a case open. Keep implementation code out.
 - Leave out what a later document of the same process holds, such as the order of work and the tests.
 - Write "must", "should" and "may" in lower case, with their plain meaning.
 - Keep to one topic.
@@ -85,7 +85,7 @@ the Backstage catalog. This can later be extended to APIs, Resources and other
 potentially useful entities.
 ````
 
-## Examples: a behaviour stated so that it can be checked
+## Examples: a behavior stated so that it can be checked
 
 ### A two-sentence rule on where the new character may go
 

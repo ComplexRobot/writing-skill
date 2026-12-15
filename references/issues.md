@@ -21,7 +21,7 @@ Read this file before writing or rewriting an issue.
 ## A task or a feature request
 
 - Open with the problem, then state the outcome wanted.
-- Describe the outcome as behaviour a reader can check, and leave the method to whoever does the work.
+- Describe the outcome as behavior a reader can check, and leave the method to whoever does the work.
 - Keep a design in a linked document.
 
 ## A tracking issue

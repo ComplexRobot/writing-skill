@@ -11,7 +11,7 @@ Read this file before writing or editing a README.
 - Only when asked, say what the project does not do.
 - Add a help section only when asked.
 - Add a contributing section only when asked.
-- Leave the licence out of a README when the hosting page shows the licence beside the README.
+- Leave the license out of a README when the hosting page shows the license beside the README.
 - Change the README when the code it describes changes.
 
 ## Principles

@@ -47,7 +47,7 @@ How would you describe in plain English the characteristics that distinguish Bay
 - Give the command or the link that gets the release.
 - Say in the first paragraph what needs the reader's attention.
 - State an unknown as one plain sentence, with what was done about it.
-- Write each change as one sentence, and add the old behaviour when it shows why the change matters.
+- Write each change as one sentence, and add the old behavior when it shows why the change matters.
 
 ### A security point release: the flaw, its identifier and the action asked
 
@@ -91,7 +91,7 @@ We know how much this hurt our customers. We’re ashamed it happened.
 - Say so plainly when nothing is wrong.
 - Show the failing case in code when saying that a change breaks something.
 
-### A review comment labelled "Nit": one observation, then a choice of two fixes
+### A review comment labeled "Nit": one observation, then a choice of two fixes
 
 https://chromium-review.googlesource.com/c/chromium/src/+/8823586
 

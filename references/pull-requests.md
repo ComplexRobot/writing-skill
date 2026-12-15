@@ -80,7 +80,7 @@ Ran the tool before and after and it looked the same.
 
 ## Examples: a revert
 
-### A revert because behaviour differs across platforms, with a request for discussion
+### A revert because behavior differs across platforms, with a request for discussion
 
 https://github.com/rust-lang/rust/pull/130846
 
