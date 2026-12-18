@@ -100,7 +100,6 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 - Replace a stale phrase with the plain thing meant. A stale phrase is a figure of speech that is common in print, idioms included. Keep a phrasal verb such as "leave out" or "spell out".
 - Describe what software does, not what it wants or feels.
 - Leave out superlatives, guarantees and praise of the work.
-- Leave a commonly known abbreviation, such as UTC, AM, MIT or PR, as it is, and spell out any other where it first appears. An abbreviation is commonly known when readers see it more often than the words it abbreviates. In one text, use at most three abbreviations that need spelling out.
 - Use the spellings of one variety of English, such as American English or British English, throughout a text. Take the variety from the existing texts of the project that the text belongs to. When the project has no such texts, infer the variety from a setting of the requester's system, such as the locale or the time zone. When neither the project nor that system shows the variety, ask the requester which variety to use.
 
 ## Names, numbers and examples
