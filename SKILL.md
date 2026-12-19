@@ -116,17 +116,17 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 - Attribute a claim, a finding or a quotation to a named person or document, in the sentence that holds it. Words shown as an example of wording are not a quotation.
 - Refer to another text, change or issue by its exact identifier.
 
-## Reasons, limits and doubt
+## Justifications, limits and doubt
 
 ### Principles
 
 - Say in a plain sentence what is not known.
 - Name the costs as plainly as the benefits.
 - Give bad news in the same plain tone as good news.
+- Justify a rule, an order, a decision or a requirement only when the reader cannot understand it without the justification.
 
 ### Rules
 
-- Give the reason with every change and decision.
 - When a claim or a result has a limit, an assumption or a known flaw, say so once, in the sentence that holds the claim or the result, without apology.
 - Put a doubt in the sentence it belongs to, and name what the doubt depends on. Drop a qualifier that only weakens the sentence.
 - Mark an interpretation as an interpretation and a guess as a guess. State as certain only what was measured or read.
