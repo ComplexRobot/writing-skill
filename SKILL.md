@@ -160,7 +160,6 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 
 - Put a comma before the "and", "but" or "so" that joins two complete clauses. An imperative counts as a complete clause.
 - Use a colon only after a complete clause, before a list, an example or a quotation. A colon may follow a single word or phrase in a heading or a title.
-- Use a semicolon between two complete clauses that no connecting word joins, and between list items that hold commas.
 
 ## Faults of a machine writer
 
