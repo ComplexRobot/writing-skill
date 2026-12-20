@@ -13,7 +13,8 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 
 ### Principles
 
-- Decide who the reader is and what the reader must do or know after reading, and write only what serves that purpose.
+- Decide who the reader is, what the reader already knows and what the reader must know or do after reading.
+- Leave out facts the writer knows but the reader does not need.
 - State the point in one or two plain sentences before drafting.
 - Read existing texts of the same kind that appear where the new text will appear, and take their form, length and voice.
 - Decide which job the text has. In a text that records a decision, give the detail of that decision or point to the detail by an exact identifier. In a text that sets a task, state the outcome, and leave the method to whoever does the work.
@@ -67,7 +68,6 @@ Follow the rules and the principles alike. A rule has a test that a text passes 
 ### Principles
 
 - Link each sentence to the previous sentence by repeating a key noun from the previous sentence or by naming something the previous sentence introduced.
-- Write out every step of the reasoning, including the step that the writer knows and the text lacks.
 - Add a connecting word when the relation between two sentences is not obvious, and leave it out when the order of the ideas already shows the relation.
 - Mark a change of direction with "But", "So", "And" or "Yet" at the start of the sentence.
 
